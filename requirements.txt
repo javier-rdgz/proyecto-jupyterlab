@@ -1,3 +1,6 @@
 jupyterlab==4.6.7
 lckr-jupyterlab-variableinspector
 jupytext
+pandas
+matplotlib 
+scikit-learn
